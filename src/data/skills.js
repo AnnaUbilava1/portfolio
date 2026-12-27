@@ -11,22 +11,27 @@ export const skillGroups = [
   },
   {
     category: 'Web Development',
-    items: ['React', 'HTML', 'CSS', 'Django'],
+    items: ['React', 'Node.js', 'Express.js', 'HTML', 'CSS', 'Django', 'Prisma ORM',],
   },
   {
-    category: 'Data & Databases',
+    category: 'Databases',
     items: [
-      'SQL',
       'PostgreSQL',
       'MariaDB',
       'ScyllaDB',
       'MongoDB',
+    ],
+  },
+  {
+    category: 'Data Concepts',
+    items: [
+      'SQL',
       'Database Design',
+      'Data Modeling',
       'Normalization',
       'Indexing',
       'Transactions',
       'Distributed Databases',
-      'Data Modeling',
     ],
   },
   {
@@ -34,7 +39,7 @@ export const skillGroups = [
     items: [
       'GitHub',
       'Postman',
-      'AWS Amplify',
+      'AWS (EC2, S3, Amplify)',
       'Vercel',
       'Docker',
       'Jira',
@@ -48,6 +53,7 @@ export const skillGroups = [
       'CI/CD workflows',
       'Software engineering principles',
       'Mocha testing',
+      'RESTful APIs',
     ],
   },
   {
@@ -59,9 +65,31 @@ export const skillGroups = [
   {
     category: 'Languages',
     items: [
-      'Georgian',
-      'English',
+      'Georgian (Native)',
+      'English (IELTS 8.0 - C1)',
     ],
   },
+  {
+    category: 'Computer Skills',
+    items: [
+      'Agile teamwork',
+      'CI/CD workflows',
+      'Software engineering principles',
+      'Mocha testing',
+      'RESTful APIs',
+    ],
+  },
+  {
+    category: 'Soft Skills',
+    items: [
+     'Teamwork', 
+     'Leadership', 
+     'Problem-solving', 
+     'Creativity', 
+     'Critical Thinking', 
+     'Attention to Detail', 
+     'Communication'
 
+    ],
+  },
 ]

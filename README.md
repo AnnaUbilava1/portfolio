@@ -14,8 +14,9 @@ Edit files in `src/data/`:
 ## Commands
 
 ```bash
+npm install
 npm run dev
 npm run build
 ```
 
- <!-- Deploy the `dist/` folder (Vercel, Netlify, GitHub Pages) and add that URL to your CV. -->
+ <!-- Deploy the `dist/` folder (Vercel, Netlify, GitHub Pages) to add the URL to CV. -->
