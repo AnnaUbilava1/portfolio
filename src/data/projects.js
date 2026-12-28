@@ -48,7 +48,7 @@ export const projects = [
       'License plate autocomplete, automated price calculation, payment tracking, dashboard analytics, and staff commission tracking.',
       'Designed the database schema, API endpoints, and system architecture while collaborating in a two-developer team.',
     ],
-    image: '',
+    image: '/projects/gloss.png',
     tags: [
       'React Native',
       'Expo',
