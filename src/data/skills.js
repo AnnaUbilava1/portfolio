@@ -6,12 +6,13 @@ export const skillGroups = [
       'TypeScript',
       'Java',
       'Python',
+      'PHP',
       'OCaml',
     ],
   },
   {
     category: 'Web Development',
-    items: ['React', 'Node.js', 'Express.js', 'HTML', 'CSS', 'Django', 'Prisma ORM',],
+    items: ['React', 'Node.js', 'Express.js', 'HTML', 'CSS', 'Django', 'Laravel', 'Prisma ORM',],
   },
   {
     category: 'Databases',
