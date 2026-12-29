@@ -4,7 +4,6 @@ import './Projects.css'
 function ProjectCard({ project }) {
   const { title, bullets, image, tags, links, team } = project
   const hasLive = Boolean(links.live)
-
   const openLive = () => {
     window.open(links.live, '_blank', 'noopener,noreferrer')
   }
@@ -61,6 +60,16 @@ function ProjectCard({ project }) {
             onClick={stopCardNavigation}
           >
             Live demo →
+          </a>
+        )}
+        {links.presentation && (
+          <a
+            href={links.presentation}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={stopCardNavigation}
+          >
+            Project Presentation →
           </a>
         )}
         {links.repo && (

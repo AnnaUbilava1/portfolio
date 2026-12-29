@@ -59,7 +59,8 @@ export const projects = [
       'JWT',
     ],
     links: {
-      live: '',
+      live: null,
+      presentation: '/presentations/GlossApp Car Wash Management System.pdf',
       repo: 'https://github.com/AnnaUbilava1/GlossApp.git',
     },
     featured: true,
